@@ -14,7 +14,7 @@ class Solution {
                 continue;
             }
             boolean canMerge = true;
-            for (int[] res : restrictions) {
+            for (int res[] : restrictions) {
                 int rootX = find(parent, res[0]);
                 int rootY = find(parent, res[1]);
                 if ((rootU == rootX && rootV == rootY) || (rootU == rootY && rootV == rootX)) {
