@@ -457,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1267-count-servers-that-communicate) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/3310-remove-methods-from-project) |
@@ -479,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0994-rotting-oranges) |
 | [1096-brace-expansion-ii](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1096-brace-expansion-ii) |
@@ -490,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [2076-process-restricted-friend-requests](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2076-process-restricted-friend-requests) |
 | [3310-remove-methods-from-project](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/3310-remove-methods-from-project) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -1054,6 +1057,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0128-longest-consecutive-sequence) |
 | [0200-number-of-islands](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
+| [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1267-count-servers-that-communicate) |
 | [2076-process-restricted-friend-requests](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2076-process-restricted-friend-requests) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
@@ -1232,4 +1236,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/3934-smallest-unique-subarray) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
