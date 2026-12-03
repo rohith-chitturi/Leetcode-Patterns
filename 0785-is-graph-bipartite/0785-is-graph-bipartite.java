@@ -22,6 +22,6 @@ class Solution {
                 dfs(graph,neighbor,1-c,colors);
             }
         }
-        return ;
+        return;
     }
 }
