@@ -37,11 +37,12 @@ class Solution {
                 }
             }
         }
-        int[][] res=new int[ans.size()][3];
-        for(int i=0;i<ans.size();i++){
-            res[i]=ans.get(i);
-        }
-        return res;
+        // int[][] res=new int[ans.size()][3];
+        // for(int i=0;i<ans.size();i++){
+        //     res[i]=ans.get(i);
+        // }
+        // return res;
+        return ans.toArray(new int[ans.size()][]);
     }
     public boolean valid(int i,int j,int m,int n){
         if(i<0 || i>=n || j<0||j>=m){
