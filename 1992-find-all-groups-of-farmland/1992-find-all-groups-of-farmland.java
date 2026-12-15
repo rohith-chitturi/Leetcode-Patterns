@@ -37,7 +37,7 @@ class Solution {
                 }
             }
         }
-        int[][] res=new int[ans.size()][4];
+        int[][] res=new int[ans.size()][3];
         for(int i=0;i<ans.size();i++){
             res[i]=ans.get(i);
         }
