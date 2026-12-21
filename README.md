@@ -474,6 +474,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
 | [0572-subtree-of-another-tree](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1992-find-all-groups-of-farmland) |
@@ -500,6 +501,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0301-remove-invalid-parentheses](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0301-remove-invalid-parentheses) |
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0994-rotting-oranges) |
@@ -513,6 +515,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
+| [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [2076-process-restricted-friend-requests](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2097-valid-arrangement-of-pairs) |
@@ -1072,6 +1075,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0502-ipo](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0502-ipo) |
 | [0658-find-k-closest-elements](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0658-find-k-closest-elements) |
 | [0692-top-k-frequent-words](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0692-top-k-frequent-words) |
+| [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0767-reorganize-string) |
 | [0973-k-closest-points-to-origin](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1046-last-stone-weight) |
@@ -1265,6 +1269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Shortest Path
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Queue
 |  |
@@ -1302,4 +1307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/2097-valid-arrangement-of-pairs) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
