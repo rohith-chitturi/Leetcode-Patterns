@@ -190,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0089-gray-code) |
 | [0149-max-points-on-a-line](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0149-max-points-on-a-line) |
 | [0268-missing-number](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0371-sum-of-two-integers) |
 | [0380-insert-delete-getrandom-o1](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0380-insert-delete-getrandom-o1) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -1327,4 +1328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [1631-path-with-minimum-effort](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1631-path-with-minimum-effort) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
