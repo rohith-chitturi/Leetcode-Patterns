@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0739-daily-temperatures) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0835-image-overlap) |
 | [0846-hand-of-straights](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0846-hand-of-straights) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -282,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [1140-stone-game-ii](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1140-stone-game-ii) |
 | [1406-stone-game-iii](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1510-stone-game-iv) |
@@ -491,6 +493,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1631-path-with-minimum-effort) |
@@ -520,6 +523,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0672-bulb-switcher-ii](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0994-rotting-oranges) |
@@ -864,6 +868,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0658-find-k-closest-elements](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0713-subarray-product-less-than-k) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -1110,6 +1115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0692-top-k-frequent-words](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0692-top-k-frequent-words) |
 | [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
 | [0767-reorganize-string](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0767-reorganize-string) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0973-k-closest-points-to-origin](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0973-k-closest-points-to-origin) |
 | [1046-last-stone-weight](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1046-last-stone-weight) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -1139,6 +1145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0547-number-of-provinces) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0785-is-graph-bipartite) |
 | [1267-count-servers-that-communicate](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1267-count-servers-that-communicate) |
 | [1631-path-with-minimum-effort](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1631-path-with-minimum-effort) |
@@ -1177,6 +1184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0074-search-a-2d-matrix) |
 | [0130-surrounded-regions](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0200-number-of-islands) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [0835-image-overlap](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0835-image-overlap) |
 | [0994-rotting-oranges](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0994-rotting-oranges) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1074-number-of-submatrices-that-sum-to-target) |
@@ -1347,6 +1355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0743-network-delay-time](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0743-network-delay-time) |
+| [0778-swim-in-rising-water](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/0778-swim-in-rising-water) |
 | [1631-path-with-minimum-effort](https://github.com/rohith-chitturi/Leetcode-Patterns/tree/master/1631-path-with-minimum-effort) |
 ## Brainteaser
 |  |
